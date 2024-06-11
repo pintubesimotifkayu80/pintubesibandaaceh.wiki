@@ -1,6 +1,6 @@
 KOKOH!!! WA 0821 7001 0763 (FORTRESS) Pintu Plat Besi Polos di Karangasem 
 
-![KOKOH!!! WA 0821 7001 0763 (FORTRESS) Pintu Plat Besi Polos di Karangasem ](https://i.pinimg.com/736x/90/47/02/904702f671fd01a1cdbb14b56f85cc1e.jpg)
+![KOKOH!!! WA 0821 7001 0763 (FORTRESS) Pintu Plat Besi Polos di Karangasem ](https://i.pinimg.com/736x/cf/07/0b/cf070b4fa567d0efe2432f41d2d0d367.jpg)
 
 KOKOH!!! WA 0821 7001 0763 (FORTRESS) Pintu Plat Besi Polos di Karangasem, Pintu Plat Minimalis di Melaya, Pintu Rumah Besi Minimalis di Blahbatuh, Pintu Rumah Dari Besi di Tampaksiring, Pintu Rumah Minimalis Besi di Buleleng.
 
